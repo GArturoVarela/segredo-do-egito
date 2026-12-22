@@ -10,6 +10,9 @@ Jogo educativo de História, em pixel art, ambientado em Set Maat (hoje Deir el-
 
 **Jogar:** <https://garturovarela.github.io/segredo-do-egito/>
 
+> ### 🎮 Faço jogos sob encomenda
+> Entre em contato: **(28) 99920-2418**
+
 ## Missão
 
 > Quem construía os túmulos dos faraós, e como era a vida deles?
@@ -43,7 +46,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
   - Diego Delso, foto aérea das ruínas da aldeia (2022), sob licença [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pt-br).
 - As pessoas comuns do jogo são fictícias. Os fatos históricos se baseiam em estudos sobre a aldeia de Deir el-Medina.
 
-**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/)
+**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/) · Telefone (28) 99920-2418
 
 ## Outros jogos da série
 
